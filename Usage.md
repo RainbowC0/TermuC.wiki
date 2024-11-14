@@ -1,6 +1,4 @@
-## Usage
-
-### Basic
+## Basic
 
 Open TermuC, click the bottom button and a buttom file list appear. Select a C/C++ source file or click the "+" button on the top-right of bottom list to create a new file.
 
@@ -10,14 +8,14 @@ Edit text. Write a "hello world" program (as following).
 #include<stdio.h>
 
 int main() {
-	puts("Hello World");
-	return 0;
+  puts("Hello World");
+  return 0;
 }
 ```
 
 Then click "Run" action button on the action bar. And you can see Termux pops up and print "Hello World".
 
-### Debug
+## Debug
 
 > [!NOTE]
 > TermuC support breakpoint debug since v0.1.4, which currently just use GDB/CLI. This will get updated in the following versions.
@@ -41,7 +39,7 @@ See also: https://gcc.gnu.org/onlinedocs/gcc-13.2.0/gnat_ugn/Introduction-to-GDB
 > [!TIP]
 > The debugger would not quit automatically. So please input `q` and press enter to close it manually.
 
-### Compile
+## Compile
 
 You can config compile flags in settings. For example, to compile a program using Eigen library, you can set the compile flags with
 
@@ -61,10 +59,8 @@ And then you can try such a C++ source:
 #include <iostream>
 #include <Eigen/Dense>
 
-using Eigen::MatrixXd;
-
 int main() {
-  MatrixXd m(2,2);
+  Eigen::MatrixXd m(2,2);
   m(0,0) = 3;
   m(1,0) = 2.5;
   m(0,1) = -1;
@@ -73,9 +69,9 @@ int main() {
 }
 ```
 
-### Clangd Compile Flags
+## Clangd Configuration
 
-The compile flags are not used for clangd, which alters another configurations.
+The compile flags are not used for clangd, which adapt another configuration.
 
 You can add a `.clangd` or `compile_commands.json` file in the directory including your source file(s). To add some compile flags for Eigen library, write a `.clangd` like this:
 

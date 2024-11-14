@@ -1,8 +1,6 @@
-## Setup
-
 To enable all features supported by [Termux](github.com/termux/termux-app), please follow the setup instruction.
 
-### Install Termux
+## Install Termux
 
 You can install Termux in 3 approaches:
 - [Github Release](https://github.com/termux/termux-app/releases)
@@ -21,7 +19,7 @@ And allow external apps to execute command in Termux. Edit `~/.termux/termux.pro
 
 Or you can go to settings and click the "Initialize Termux" to achieve it semi-automatically.
 
-### Install Clang Compiler
+## Install Clang Compiler
 
 Run the following command in Termux:
 
@@ -33,6 +31,6 @@ If succeeded, run `clang -v` and you will get version information.
 
 The `clangd` language server is also included in `clang` package. Run `clangd --version` to check if it's available.
 
-### Install TermuC
+## Install TermuC
 
 You can install TermuC via F-Droid or Github Action. Once done, please grant the "Run commands in Termux" permission to it.
