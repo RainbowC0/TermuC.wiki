@@ -41,7 +41,7 @@ See also: https://gcc.gnu.org/onlinedocs/gcc-13.2.0/gnat_ugn/Introduction-to-GDB
 
 ## Compile
 
-You can config compile flags in settings. For example, to compile a program using Eigen library, you can set the compile flags with
+You can config compile flags in settings. For example, to compile a program using Eigen library, set the compile flags with
 
 ```
 -I$PREFIX/include/eigen3
@@ -53,7 +53,7 @@ or
 `pkg-config --cflags --libs eigen3`
 ```
 
-And then you can try such a C++ source:
+And then try such a C++ source:
 
 ```cpp
 #include <iostream>
