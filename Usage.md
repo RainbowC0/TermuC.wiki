@@ -137,7 +137,7 @@ To make the command line more expressive, it provides some shell variables about
 - `$p`: Root path of the project.
 - `$o`: The output directory, according to `outputDir`.
 
-> [!TIPS]
+> [!TIP]
 > If you want use Makefile or other build systems, you can easily set the `buildCmd` and `compileCmd` to make it.
 > 
 > Even if you want to run projects in other languages, such as Java, you can set buildCMD to `javac $f` or `mvn compile`, compile CMD to `javac $f`, run CMD to `java $e.class` or `java -jar xxx`, and so on.
