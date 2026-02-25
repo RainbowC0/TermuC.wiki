@@ -13,7 +13,7 @@ Then please grant the following permissions for TermuC.
 - Back pop-up
 - Ignore battery optimization
 
-Run `termux-setup-torage` to grant storage permission for Termux.
+Run `termux-setup-storage` to grant storage permission for Termux.
 
 And allow external apps to execute command in Termux. Edit `~/.termux/termux.properties`, add one line with `allow-external-apps=true`.
 
