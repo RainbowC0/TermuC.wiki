@@ -13,11 +13,11 @@ Then please grant the following permissions for TermuC.
 - Back pop-up
 - Ignore battery optimization
 
-Run `termux-storage` to grant storage permission for Termux.
+Run `termux-setup-torage` to grant storage permission for Termux.
 
-And allow external apps to execute command in Termux. Edit `~/.termux/termux.properites`, add one line with `allow-external-apps=true`.
+And allow external apps to execute command in Termux. Edit `~/.termux/termux.properties`, add one line with `allow-external-apps=true`.
 
-Or you can go to settings and click the "Initialize Termux" to achieve it semi-automatically.
+ *Or you can go to settings and click the "Initialize Termux" to make it semi-automatically.*
 
 ## Install Clang Compiler
 
@@ -33,4 +33,4 @@ The `clangd` language server is also included in `clang` package. Run `clangd --
 
 ## Install TermuC
 
-You can install TermuC via F-Droid or Github Action. Once done, please grant the "Run commands in Termux" permission to it.
+You can install TermuC via F-Droid or Github Action or Github Releases. Once done, please grant the "Run commands in Termux" permission to it.

@@ -86,6 +86,8 @@ If your project use CMake, you can run `cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=1`
 > [!NOTE]
 > Compile flags for clangd via both `.clangd` and `compile_commands.json` should be in completed string, while those for compile can follow the shell syntax.
 
+Additionally, `clangd` support `clang-format`, so you can also write a `.clang-format` file under the root
+
 See alse: https://clangd.llvm.org/config.html
 
 ## Project
@@ -136,6 +138,7 @@ To make the command line more expressive, it provides some shell variables about
 - `$d`: Directory path including the current file.
 - `$p`: Root path of the project.
 - `$o`: The output directory, according to `outputDir`.
+- `$x`: The project's temporary directory in Termux for executing the ELF file, since the program cannot get executed in external storage.
 
 > [!TIP]
 > If you want use Makefile or other build systems, you can easily set the `buildCmd` and `compileCmd` to make it.
@@ -143,6 +146,4 @@ To make the command line more expressive, it provides some shell variables about
 > Even if you want to run projects in other languages, such as Java, you can set buildCMD to `javac $f` or `mvn compile`, compile CMD to `javac $f`, run CMD to `java $e.class` or `java -jar xxx`, and so on.
 
 > [!NOTE]
-> Since ELF programs can not be executed directly in external storage, they will be copied to a temporary directory in Termux's internal storage.
->
-> Therefore, you should ensure that the `buildCmd` generates the ELF files in the output directory for easy lookup and copying during execution. Morever, the actual running command has an extra `$exec/` prefix compared to `runCmd`, where `$exec` is a variable pointing to the directory.
+> You should ensure that the `buildCmd` generates the ELF files in the output directory for easy lookup and copying during execution. Morever, please keep`runCmd` with a prefix `$x/`.
